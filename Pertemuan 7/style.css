@@ -1,0 +1,18 @@
+body {
+    background: rgb(194, 104, 156);
+}
+
+h2 {
+    font-family: comic sans ms;
+    background-color: red;
+    text-align: center;
+}
+
+table {
+    background: gray;
+    border: 8px solid rgb(45, 7, 13);
+}
+
+.td {
+    font-weight: bold;
+}

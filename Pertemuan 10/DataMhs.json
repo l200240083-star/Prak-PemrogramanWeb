@@ -1,0 +1,37 @@
+{
+  "mahasiswa": [
+    {
+      "namaLengkap": "Zahrah Nur Rahmah",
+      "alamat": "Gatot Subroto",
+      "prodi": "Teknik Informatika",
+      "usia": 20,
+      "lulus": false,
+      "mataKuliah": [
+        "Pemrograman Web",
+        "Algoritma Pemrograman",
+        "Struktur Data"
+      ],
+      "nilai": {
+        "Aljabar Linier": "AB",
+        "Logika Matematika": "A"
+      }
+    },
+
+    {
+      "namaLengkap": "Fairuz Nawwar Fauziah",
+      "alamat" : "Jl Gonilan",
+      "prodi": "Teknik Informatika",
+      "usia": 19,
+      "lulus": false,
+      "mataKuliah": [
+        "Jaringan Komputer",
+        "Basis Data",
+        "Sistem Operasi"
+      ],
+      "nilai": {
+        "Aljabar Linier": "A",
+        "Logika Matematika": "A"
+      }
+    }
+  ]
+}

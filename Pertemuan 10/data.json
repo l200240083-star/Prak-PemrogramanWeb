@@ -1,0 +1,16 @@
+{
+    "namaLengkap" : "Zahrah Nur Rahmah",
+    "alamat" : "Jl Gatot Subroto",
+    "prodi" : "Informatika",
+    "usia" : 20,
+    "lulus" : false,
+    "mataKuliah" : [
+        "Pemrograman Web",
+        "Algoritma Pemrograman",
+        "Kapita Selekta"
+    ],
+    "nilai" : {
+        "Aljabar Linier" : "AB",
+        "Logika Matematika" : "A"
+    }
+}

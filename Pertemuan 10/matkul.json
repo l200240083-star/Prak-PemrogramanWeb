@@ -1,0 +1,12 @@
+{
+    "namaMataKuliah" : "Praktikum Pemrograman Web",
+    "jumlahSKS" : 2,
+    "jadwalKuliah" : "Jam ke-3 dan ke-4",
+    "dosenPengampu" : "Bapak Faris",
+    "materi" : [
+        "HTML Dasar",
+        "HTML Lanjut",
+        "PHP",
+        "SQL"
+    ]
+}

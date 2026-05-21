@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>Counter</title>
+
+<script>
+function CountMax()
+{
+    var wert, max;
+    max = 100;
+    
+    wert = max - (document.form1.question.value.length);
+
+    if (wert < 0) {
+        wert = max - (document.form1.question.value.length);
+        document.form1.rv_counter.value = wert;
+    } else {
+        document.form1.rv_counter.value = wert;
+    }
+}
+</script>
+
+</head>
+
+<body>
+<form name="form1" method="post" action="">
+<textarea name="question" cols="50" rows="5"
+onKeyup="CountMax();" wrap="virtual"></textarea>
+
+<br><br>
+
+Sisa Karakter :
+<input type="text" name="rv_counter" size="3" value="100">
+</form>
+</body>
+</html>
